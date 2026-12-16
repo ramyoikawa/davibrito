@@ -25,14 +25,14 @@ type Screen =
   | "em-breve";
 
 const SLIDES = [
-  "https://i.imgur.com/aQnpZP8.png",
+  "https://i.imgur.com/Qx0a4BZ.png",
   "https://i.imgur.com/adT8Xir.png",
   "https://i.imgur.com/jkQtyBn.png",
   "https://i.imgur.com/qwTca2E.png",
 ];
 
 const ZOOM_IMAGES = [
-  "https://i.imgur.com/kfkxCDL.png",
+  "https://i.imgur.com/4kiICO4.png",
   "https://i.imgur.com/xc5PyZ9.png",
   "https://i.imgur.com/ioEa30F.png",
   "https://i.imgur.com/w5JHdec.png",
