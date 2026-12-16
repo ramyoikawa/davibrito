@@ -25,17 +25,17 @@ type Screen =
   | "em-breve";
 
 const SLIDES = [
-  "https://i.imgur.com/PfrqXwz.jpeg",
-  "https://i.imgur.com/nhyedew.jpeg",
-  "https://i.imgur.com/Wc5124N.png",
-  "https://i.imgur.com/vggpS6W.jpeg",
+  "https://i.imgur.com/iWPLRim.png",
+  "https://i.imgur.com/H71QVmW.png",
+  "https://i.imgur.com/mvr7Nj7.png",
+  "https://i.imgur.com/qwTca2E.png",
 ];
 
 const ZOOM_IMAGES = [
-  "https://i.imgur.com/kkFrTl9.png",
-  "https://i.imgur.com/ufPXyDp.png",
-  "https://i.imgur.com/hWS5eR0.png",
-  "https://i.imgur.com/esNafMk.png",
+  "https://i.imgur.com/wgue1Hn.png",
+  "https://i.imgur.com/famk0U0.png",
+  "https://i.imgur.com/gLCDK3l.png",
+  "https://i.imgur.com/w5JHdec.png",
 ];
 
 const invisibleBtn: CSSProperties = {
@@ -734,7 +734,7 @@ function HomeScreen({
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 0, padding: 0 }}>
       <div style={{ position: "relative" }}>
-        <img src="https://i.imgur.com/YpKTytH.jpeg" alt="Serviços gov.br" style={imgStyle} />
+        <img src="https://i.imgur.com/wyuIlBV.jpeg" alt="Serviços gov.br" style={imgStyle} />
         <button
           aria-label="Abrir carteira de documentos"
           onClick={() => navigate("carteira")}
@@ -769,7 +769,7 @@ function CarteiraScreen({
   return (
     <div style={{ height: "calc(100vh - 72px)", position: "relative", overflow: "hidden" }}>
       <img
-        src="https://i.imgur.com/NOAb3au.jpeg"
+        src="https://i.imgur.com/P2pdgFm.jpeg"
         alt="Carteira de documentos"
         style={{
           width: "100%",
