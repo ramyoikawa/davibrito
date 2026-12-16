@@ -25,16 +25,16 @@ type Screen =
   | "em-breve";
 
 const SLIDES = [
-  "https://i.imgur.com/iWPLRim.png",
-  "https://i.imgur.com/H71QVmW.png",
-  "https://i.imgur.com/mvr7Nj7.png",
+  "https://i.imgur.com/aQnpZP8.png",
+  "https://i.imgur.com/adT8Xir.png",
+  "https://i.imgur.com/jkQtyBn.png",
   "https://i.imgur.com/qwTca2E.png",
 ];
 
 const ZOOM_IMAGES = [
-  "https://i.imgur.com/wgue1Hn.png",
-  "https://i.imgur.com/famk0U0.png",
-  "https://i.imgur.com/gLCDK3l.png",
+  "https://i.imgur.com/kfkxCDL.png",
+  "https://i.imgur.com/xc5PyZ9.png",
+  "https://i.imgur.com/ioEa30F.png",
   "https://i.imgur.com/w5JHdec.png",
 ];
 
@@ -734,7 +734,7 @@ function HomeScreen({
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 0, padding: 0 }}>
       <div style={{ position: "relative" }}>
-        <img src="https://i.imgur.com/wyuIlBV.jpeg" alt="Serviços gov.br" style={imgStyle} />
+        <img src="https://i.imgur.com/tFfQRE6.png" alt="Serviços gov.br" style={imgStyle} />
         <button
           aria-label="Abrir carteira de documentos"
           onClick={() => navigate("carteira")}
@@ -769,7 +769,7 @@ function CarteiraScreen({
   return (
     <div style={{ height: "calc(100vh - 72px)", position: "relative", overflow: "hidden" }}>
       <img
-        src="https://i.imgur.com/P2pdgFm.jpeg"
+        src="https://i.imgur.com/H3ZlYVC.png"
         alt="Carteira de documentos"
         style={{
           width: "100%",
